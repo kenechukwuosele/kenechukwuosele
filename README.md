@@ -20,7 +20,7 @@ I'm a developer who sits at the intersection of **modern web engineering** and *
 
 - 🎤 Currently building **[FinVocalist AI](https://github.com/kenechukwuosele/finvocalist-ai)** : a vertical AI tool developed with the notion of bridging natural language with your personal finances
 - 🛠️ Open-sourcing **[DbAdmin AI CLI](https://github.com/kenechukwuosele/dbadmin-ai-cli)** : talk to any SQL/NoSQL database in natural language from your terminal and get AI assistance directly in your terminal.
-- 📊 Exploring end-to-end ML with **[Vehicle Price Prediction](https://github.com/kenechukwuosele/Vehicle-Price-Prediction)** : a full scikit-learn pipeline from raw data to production-ready predictions.
+- 📊 Exploring end-to-end ML/DL with **[building GPT from scratch](https://github.com/kenechukwuosele/chatgpt-from-scratch)** : building GPT-2(chatgpt's first AI model) from scratch.
 - 🌱 Deepening expertise in **LangChain**, **RAG architectures**, **agentic AI workflows** and **Deep learning**.
 - 💬 Ask me about React, TypeScript, Python, MERN, or anything AI/ML.
 
@@ -60,11 +60,11 @@ I'm a developer who sits at the intersection of **modern web engineering** and *
 
 | Project | Description | Stack |
 |---|---|---|
-| [**FinVocalist AI**](https://github.com/kenechukwuosele/finvocalist-ai) | Vertical AI tool that converts Nigerian financial reports & market data into plain-language narratives for business owners | TypeScript · React · Python · LangChain |
+| [**catsooplmsAI**](https://github.com/kenechukwuosele/catsoopv2) | Real-time quiz management system built on CATSOOP (open-source LMS) for my final-year capstone. | FastAPI/SQLAlchemy backend · RAG-based AI hints (ChromaDB and Ollama) · Python · LangChain | deployed through cloudflare nginx tunnel
 | [**DbAdmin AI CLI**](https://github.com/kenechukwuosele/dbadmin-ai-cli) | Open-source terminal interface — query SQL/NoSQL databases using natural language, no SQL required | Python · LLM · CLI |
-| [**Vehicle Price Prediction**](https://github.com/kenechukwuosele/Vehicle-Price-Prediction) | End-to-end scikit-learn ML pipeline: EDA → feature engineering → model selection → prediction on used-car prices | Python · scikit-learn · Jupyter |
+| [**GPT-2**](https://github.com/kenechukwuosele/chatgpt-from-scratch) |  building GPT-2 (chatgpt's first AI model) from scratch | Python · pytorch · Jupyter |
 | [**Task Manager**](https://github.com/kenechukwuosele/Task-Manager) | Full-stack task management app with auth, CRUD, and real-time UI | MongoDB · Express · React · Node.js |
-| [**MovieApp**](https://github.com/kenechukwuosele/movieapp) | Browse and search millions of movies powered by the TMDB API | React · Tailwind CSS · TMDB API |
+| [**SIWES+**](https://github.com/kenechukwuosele/siwes-) | A digital platform built to improve the SIWES experience by connecting students, supervisors, and organizations in one place. | React · Tailwind CSS · python |
 | [**Subscription Tracker**](https://github.com/kenechukwuosele/SubscriptionTracker) | Dashboard to track all recurring payments — subscriptions, memberships, and more | JavaScript · Node.js |
 
 ---
@@ -94,6 +94,6 @@ I'm a developer who sits at the intersection of **modern web engineering** and *
 
 **Open to full-time roles, freelance projects, and open-source collaboration.**
 
-[oseleken9@gmail.com](mailto:oseleken9@gmail.com) · [LinkedIn](https://linkedin.com/in/kenechukwuosele) · [Portfolio](https://kenechukwuosele.github.io)
+[oseleken9@gmail.com](mailto:oseleken9@gmail.com) · [LinkedIn](https://linkedin.com/in/kenechukwuosele) · [Portfolio](https://kenechukwuosele.me)
 
 </div>
